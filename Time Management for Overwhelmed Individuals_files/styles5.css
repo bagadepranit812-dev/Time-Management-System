@@ -1,0 +1,40 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(3, 221, 236);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+}
+h1{
+  justify-content: center;
+  text-align: center;
+  color: crimson;
+  margin-bottom: 650px;
+}
+
+input[type="text"],
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border: 3px solid black;
+    border-radius: 30px;
+    font-size: 15px;
+    outline: none;
+    border-color: black;
+    align-items: center;
+}
+.submit-btn{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: rgb(4, 228, 172);
+  margin-top: 10px;
+  float: center ;
+}
+
+.submit-btn:hover{
+  color: azure;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Schedule</title>
+    <link rel="stylesheet" href="styles4.css">
+</head>
+<body>
+    <header>
+        <h1>What Are Your Daily Schedules ??</h1>
+    </header>
+    <div class="container">
+        <h2>Daily Schedule Planner</h2>
+    
+        <div class="input-group">
+          <input type="time" id="task-time" required>
+          <input type="text" id="task-name" placeholder="Task Name" required>
+          <button onclick="addTask()">Add Task</button>
+        </div>
+    
+        <div class="schedule">
+          <h3>Your Schedule</h3>
+          <ul id="task-list"></ul>
+          <button onclick="clearTasks()" class="clear-btn">Re-Schedule</button>
+
+          <button onclick="submit()" class="submit-btn">Submit</button>
+        </div>
+      </div> 
+    
+    </div>
+
+    <script src="scripts4.js"></script>
+</body>
+</html>
